@@ -402,6 +402,8 @@ console.log(allEven); // true
 - `every()` → every item must pass.
 
 ---
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/8c6b60e9-f563-400a-a717-20a783da3d7d" />
+
 
 ## 7. Reducing and converting
 
@@ -627,9 +629,9 @@ console.log(fruits);  // ["apple", "banana", "mango"]
 > **One-line memory trick:** `map` transforms, `filter` selects, `find` finds one, `some` checks one-or-more, `every` checks all, and `reduce` combines.
 
 ---
-
-<sub>Prepared for: **Palepu Veerababu** | Topic: JavaScript Array Utility Methods</sub>
-
+| Topic: JavaScript Array Utility Methods</sub>
 
 
-![alt text](image-3.png)
+
+<img width="260" height="260" alt="image" src="https://github.com/user-attachments/assets/4a337a4e-54e9-4dfa-b6de-a77dff404104" />
+
