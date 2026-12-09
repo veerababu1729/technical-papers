@@ -2,6 +2,8 @@
 <p align="center">
   <img src="image-2.png" alt="JavaScript Array Utility Methods" />
 </p>
+<img width="512" height="340" alt="image" src="https://github.com/user-attachments/assets/86063e18-3016-4afd-aef3-b7f40deec3bc" />
+
 
 # JavaScript Array Utility Methods
 
