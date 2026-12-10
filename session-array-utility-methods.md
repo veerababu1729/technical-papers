@@ -402,8 +402,6 @@ console.log(allEven); // true
 - `every()` → every item must pass.
 
 ---
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/8c6b60e9-f563-400a-a717-20a783da3d7d" />
-
 
 ## 7. Reducing and converting
 
